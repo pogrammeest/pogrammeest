@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/timeline.svg" alt="Work and study timeline: college, web studio, LLProduction+, Pragmatics, dfa-media.ru, fintech, h2o-models.com, university, evm.eco" width="100%">
+  <img src="assets/timeline.svg" alt="Work and study timeline: college, web studio, LLProduction+, pragmatics.pro, dfa-media.ru, fintech, h2o-models.com, university, evm.eco" width="100%">
 </p>
 
 <p align="center">
